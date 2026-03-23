@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 2 Weather & Currency</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <section id="weather-section">
+        <h2>Current Weather in Calgary</h2>
+        <div id="weather-display">
+            <p>Loading weather</p>
+        </div>
+    </section>
+
+    <hr>
+
+    <section id="currency-section">
+        <h2>Currency Converter</h2>
+        <input type="number" id="amount" placeholder="Enter amount" value="1">
+
+        <select id="from-currency">
+            <option value="USD">USD</option>
+            <option value="CAD">CAD</option>
+            <option value="JPY">JPY</option>
+            <option value="EUR">EUR</option>
+            <option value="AUD">AUD</option>
+            <option value="BRL">BRL</option>
+            <option value="GBP">GBP</option>
+            <option value="INR">INR</option>
+            <option value="CHF">CHF</option>
+            <option value="CNY">CNY</option>
+        </select>
+
+        <span>to</span>
+
+        <select id="to-currency">
+            <option value="CAD">CAD</option>
+            <option value="USD">USD</option>
+            <option value="AUD">AUD</option>
+            <option value="GBP">GBP</option>
+            <option value="EUR">EUR</option>
+            <option value="CHF">CHF</option>
+            <option value="BRL">BRL</option>
+            <option value="CNY">CNY</option>
+            <option value="JPY">JPY</option>
+            <option value="INR">INR</option>
+        </select>
+
+        <button id="convert-btn">Convert</button>
+
+        <div id="currency-display">
+        </div>
+    </section>
+</div>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
